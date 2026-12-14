@@ -1,2 +1,4 @@
-# fix-flow
+# fix-flow strengthens mechanic shops
 FixFlow that lets your techs upload photos and lets customers approve jobs instantly — no more texting photos manually.
+FixFlow provides total control through a centralized dashboard.technician notes and voice memos are organized and easily accessible.ensure no repair order ever falls through the cracks.It’s time to stop losing revenue to slow approvals and start growing your business with confidence.
+Every minute a car sits waiting for a customer’s go-ahead, you’re losing valuable bay time and revenue. Shops using FixFlow estimate 30-60% increase in approval rates, directly translating to higher revenue This system also gives you a warm lead tracker with the Dashboard’s.First, you’ll get a free website update to modernize your online presence and attract more customers. Then, we’ll conduct a $97 workflow audit, a deep dive into your current processes to pinpoint exactly where you’re losing revenue. This isn’t just a discount; it’s a strategic investment in your shop’s future. So, how do you take advantage of this incredible offer?
